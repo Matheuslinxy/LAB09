@@ -1,0 +1,3 @@
+[02/11/2025 20:43:10] [INFO] Usuário fez login.
+[02/11/2025 20:43:10] [WARN] Tentativa de acesso indevido detectada.
+[02/11/2025 20:43:10] [ERROR] Erro crítico: falha de autenticação.
